@@ -1,0 +1,10 @@
+site_name: "Efemérides Lunares Brasil 2026–2027"
+site_description: "Base aberta em `CSV` e `JSON` com as datas, horários oficiais de Brasília (UTC-3) e distância Terra-Lua (km) de todas as fases principais da Lua em 2026 e 2027."
+site_url: https://efemerides-lunares-brasil-2026-2027.readthedocs.io/en/latest/
+repo_url: https://github.com/nyxmkt/efemerides-lunares-brasil-2026-2027
+theme:
+  name: readthedocs
+nav:
+  - Referência e Dados Abertos: index.md
+exclude_docs: |
+  /index.html
